@@ -1,9 +1,7 @@
 <?php
 
-/**
- * Class DBConnection
- * Membuat koneksi PDO ke database SIMRS
- */
+//Class DBConnection Membuat koneksi PDO ke database SIMRS
+
 class DBConnection {
 
     private $host = "localhost";
@@ -12,10 +10,7 @@ class DBConnection {
     private $pass = "";
     private $conn;
 
-    /**
-     * Membuat koneksi database
-     * @return PDO
-     */
+    //membuat koneksi database @return PDO
     public function connect() {
         $this->conn = null;
 

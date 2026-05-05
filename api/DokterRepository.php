@@ -8,9 +8,8 @@ class DokterRepository {
         $this->conn = $db;
     }
 
-    /**
-     * Ambil laporan dokter per bulan & tahun
-     */
+    //Ambil laporan dokter per bulan & tahun
+    
     public function getLaporan($bulan, $tahun) {
 
         $query = "
